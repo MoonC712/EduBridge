@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: education-opportunity-phase1
+Version: 0.4.7
+Summary: Korea PISA 2022 educational opportunity model with time-responsive interventions and interpretable PCA maps
+Requires-Python: >=3.10
+Requires-Dist: numpy>=1.26
+Requires-Dist: pandas>=2.1
+Requires-Dist: scipy>=1.11
+Requires-Dist: scikit-learn>=1.4
+Requires-Dist: pyreadstat>=1.2.7
+Requires-Dist: requests>=2.31
+Requires-Dist: plotly>=5.24
+Requires-Dist: streamlit>=1.40
+Requires-Dist: fastapi>=0.115
+Requires-Dist: uvicorn[standard]>=0.30
+Requires-Dist: httpx>=0.27

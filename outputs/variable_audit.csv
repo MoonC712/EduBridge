@@ -1,0 +1,102 @@
+category,dimension,variable,level,direction,role,available,label
+base,,CNT,student,,required pipeline field,True,Country code 3-character
+base,,CNTSCHID,student,,required pipeline field,True,Intl. School ID
+base,,W_FSTUWT,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT WEIGHT
+base,,PAREDINT,student,,required pipeline field,True,Index highest parental education (international years of schooling scale)
+base,,HISEI,student,,required pipeline field,True,Highest parental occupational status (ISEI) based on 4-digit human coded ISCO
+base,,W_FSTURWT1,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 1
+base,,W_FSTURWT2,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 2
+base,,W_FSTURWT3,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 3
+base,,W_FSTURWT4,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 4
+base,,W_FSTURWT5,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 5
+base,,W_FSTURWT6,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 6
+base,,W_FSTURWT7,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 7
+base,,W_FSTURWT8,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 8
+base,,W_FSTURWT9,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 9
+base,,W_FSTURWT10,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 10
+base,,W_FSTURWT11,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 11
+base,,W_FSTURWT12,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 12
+base,,W_FSTURWT13,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 13
+base,,W_FSTURWT14,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 14
+base,,W_FSTURWT15,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 15
+base,,W_FSTURWT16,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 16
+base,,W_FSTURWT17,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 17
+base,,W_FSTURWT18,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 18
+base,,W_FSTURWT19,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 19
+base,,W_FSTURWT20,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 20
+base,,W_FSTURWT21,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 21
+base,,W_FSTURWT22,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 22
+base,,W_FSTURWT23,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 23
+base,,W_FSTURWT24,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 24
+base,,W_FSTURWT25,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 25
+base,,W_FSTURWT26,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 26
+base,,W_FSTURWT27,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 27
+base,,W_FSTURWT28,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 28
+base,,W_FSTURWT29,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 29
+base,,W_FSTURWT30,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 30
+base,,W_FSTURWT31,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 31
+base,,W_FSTURWT32,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 32
+base,,W_FSTURWT33,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 33
+base,,W_FSTURWT34,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 34
+base,,W_FSTURWT35,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 35
+base,,W_FSTURWT36,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 36
+base,,W_FSTURWT37,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 37
+base,,W_FSTURWT38,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 38
+base,,W_FSTURWT39,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 39
+base,,W_FSTURWT40,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 40
+base,,W_FSTURWT41,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 41
+base,,W_FSTURWT42,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 42
+base,,W_FSTURWT43,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 43
+base,,W_FSTURWT44,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 44
+base,,W_FSTURWT45,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 45
+base,,W_FSTURWT46,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 46
+base,,W_FSTURWT47,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 47
+base,,W_FSTURWT48,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 48
+base,,W_FSTURWT49,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 49
+base,,W_FSTURWT50,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 50
+base,,W_FSTURWT51,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 51
+base,,W_FSTURWT52,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 52
+base,,W_FSTURWT53,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 53
+base,,W_FSTURWT54,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 54
+base,,W_FSTURWT55,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 55
+base,,W_FSTURWT56,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 56
+base,,W_FSTURWT57,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 57
+base,,W_FSTURWT58,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 58
+base,,W_FSTURWT59,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 59
+base,,W_FSTURWT60,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 60
+base,,W_FSTURWT61,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 61
+base,,W_FSTURWT62,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 62
+base,,W_FSTURWT63,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 63
+base,,W_FSTURWT64,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 64
+base,,W_FSTURWT65,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 65
+base,,W_FSTURWT66,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 66
+base,,W_FSTURWT67,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 67
+base,,W_FSTURWT68,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 68
+base,,W_FSTURWT69,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 69
+base,,W_FSTURWT70,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 70
+base,,W_FSTURWT71,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 71
+base,,W_FSTURWT72,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 72
+base,,W_FSTURWT73,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 73
+base,,W_FSTURWT74,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 74
+base,,W_FSTURWT75,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 75
+base,,W_FSTURWT76,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 76
+base,,W_FSTURWT77,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 77
+base,,W_FSTURWT78,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 78
+base,,W_FSTURWT79,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 79
+base,,W_FSTURWT80,student,,required pipeline field,True,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 80
+base,,CNT,school,,required pipeline field,True,Country code 3-character
+base,,CNTSCHID,school,,required pipeline field,True,Intl. School ID
+base,,SC001Q01TA,school,,required pipeline field,True,Which of the following definitions best describes the community in which your school is located?
+indicator,resources,HOMEPOS,student,1,home material and cultural possessions,True,Home possessions (WLE)
+indicator,resources,EDUSHORT,school,-1,shortage of educational materials and infrastructure,True,Shortage of educational material (WLE)
+indicator,human_support,FAMSUP,student,1,perceived family support,True,Family support (WLE)
+indicator,human_support,TEACHSUP,student,1,teacher support in mathematics,True,Mathematics Teacher Support (WLE)
+indicator,digital_access,ICTHOME,student,1,ICT availability outside school,True,ICT availability outside of school  (WLE)
+indicator,digital_access,ICTQUAL,student,1,quality of access to ICT at school,True,Quality of access to ICT (WLE)
+indicator,digital_access,ICTENQ,student,1,ICT use in enquiry-based learning activities,True,Use of ICT in enquiry-based learning activities (WLE)
+indicator,learning_agency,GROSAGR,student,1,growth mindset,True,Growth Mindset (WLE)
+indicator,learning_agency,MATHEFF,student,1,formal and applied mathematics self-efficacy,True,Mathematics self-efficacy: formal and applied mathematics - response options reversed in 2022 (WLE)
+indicator,learning_agency,MATHPERS,student,1,proactive and persistent mathematics study behaviour,True,Effort and Persistence in Mathematics  (WLE)
+indicator,wellbeing,BELONG,student,1,sense of belonging at school,True,Sense of belonging (WLE)
+indicator,wellbeing,LIFESAT,student,1,life satisfaction,True,Students' Life Satisfaction across Domains (WLE)
+indicator,wellbeing,ANXMAT,student,-1,"mathematics anxiety, reverse-scored",True,Mathematics Anxiety (WLE)

@@ -1,0 +1,56 @@
+{
+  "student_file": "/Users/isabellechang/Desktop/Capstone/education_model_phase1/data/raw/CY08MSP_STU_QQQ.sav",
+  "school_file": "/Users/isabellechang/Desktop/Capstone/education_model_phase1/data/raw/CY08MSP_SCH_QQQ.sav",
+  "base_missing": [],
+  "dimensions": {
+    "resources": {
+      "available": [
+        "HOMEPOS",
+        "EDUSHORT"
+      ],
+      "missing": [],
+      "minimum_nonmissing": 2,
+      "passes": true
+    },
+    "human_support": {
+      "available": [
+        "FAMSUP",
+        "TEACHSUP"
+      ],
+      "missing": [],
+      "minimum_nonmissing": 2,
+      "passes": true
+    },
+    "digital_access": {
+      "available": [
+        "ICTHOME",
+        "ICTQUAL",
+        "ICTENQ"
+      ],
+      "missing": [],
+      "minimum_nonmissing": 2,
+      "passes": true
+    },
+    "learning_agency": {
+      "available": [
+        "GROSAGR",
+        "MATHEFF",
+        "MATHPERS"
+      ],
+      "missing": [],
+      "minimum_nonmissing": 2,
+      "passes": true
+    },
+    "wellbeing": {
+      "available": [
+        "BELONG",
+        "LIFESAT",
+        "ANXMAT"
+      ],
+      "missing": [],
+      "minimum_nonmissing": 2,
+      "passes": true
+    }
+  },
+  "passes": true
+}

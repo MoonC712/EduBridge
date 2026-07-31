@@ -1,0 +1,125 @@
+{
+  "dimensions": {
+    "resources": {
+      "measurement_model": "formative",
+      "indicators": [
+        "HOMEPOS",
+        "EDUSHORT"
+      ],
+      "complete_case_n": 6364,
+      "score_coverage": 0.9860551595909514,
+      "descriptive_cronbach_alpha_not_a_validity_gate": 0.038275609745652917,
+      "pca_first_component_explained_variance": 0.5097564040051126,
+      "equal_weight_vs_pca_spearman": 0.9999754603955842,
+      "pca_loadings": {
+        "HOMEPOS": 0.7025625661139091,
+        "EDUSHORT": 0.7116219787889068
+      },
+      "leave_one_indicator_out_spearman": {}
+    },
+    "human_support": {
+      "measurement_model": "formative",
+      "indicators": [
+        "FAMSUP",
+        "TEACHSUP"
+      ],
+      "complete_case_n": 6262,
+      "score_coverage": 0.9702510071273629,
+      "descriptive_cronbach_alpha_not_a_validity_gate": 0.25670170479868104,
+      "pca_first_component_explained_variance": 0.5736322380576572,
+      "equal_weight_vs_pca_spearman": 0.999978255761912,
+      "pca_loadings": {
+        "FAMSUP": 0.7119451322318694,
+        "TEACHSUP": 0.7022350950296816
+      },
+      "leave_one_indicator_out_spearman": {}
+    },
+    "digital_access": {
+      "measurement_model": "formative",
+      "indicators": [
+        "ICTHOME",
+        "ICTQUAL",
+        "ICTENQ"
+      ],
+      "complete_case_n": 6069,
+      "score_coverage": 0.9482491478153083,
+      "descriptive_cronbach_alpha_not_a_validity_gate": 0.25595440446992074,
+      "pca_first_component_explained_variance": 0.4406428264697688,
+      "equal_weight_vs_pca_spearman": 0.9405416759280815,
+      "pca_loadings": {
+        "ICTHOME": -0.030235582024549176,
+        "ICTQUAL": 0.7046985848817794,
+        "ICTENQ": 0.708862267330724
+      },
+      "leave_one_indicator_out_spearman": {
+        "DIGITAL_ACCESS__ICTHOME__Z": 0.9458669097993675,
+        "DIGITAL_ACCESS__ICTQUAL__Z": 0.8138760471800424,
+        "DIGITAL_ACCESS__ICTENQ__Z": 0.7677121743399562
+      }
+    },
+    "learning_agency": {
+      "measurement_model": "formative",
+      "indicators": [
+        "GROSAGR",
+        "MATHEFF",
+        "MATHPERS"
+      ],
+      "complete_case_n": 6305,
+      "score_coverage": 0.9814068794546018,
+      "descriptive_cronbach_alpha_not_a_validity_gate": 0.480717916177003,
+      "pca_first_component_explained_variance": 0.5201985029762483,
+      "equal_weight_vs_pca_spearman": 0.9447732031391938,
+      "pca_loadings": {
+        "GROSAGR": 0.21457529744705012,
+        "MATHEFF": 0.6854511475332515,
+        "MATHPERS": 0.6957831314934695
+      },
+      "leave_one_indicator_out_spearman": {
+        "LEARNING_AGENCY__GROSAGR__Z": 0.8730704834409707,
+        "LEARNING_AGENCY__MATHEFF__Z": 0.8878607951521972,
+        "LEARNING_AGENCY__MATHPERS__Z": 0.8904312599908132
+      }
+    },
+    "wellbeing": {
+      "measurement_model": "formative",
+      "indicators": [
+        "BELONG",
+        "LIFESAT",
+        "ANXMAT"
+      ],
+      "complete_case_n": 0,
+      "score_coverage": 0.9775333126743105,
+      "descriptive_cronbach_alpha_not_a_validity_gate": null,
+      "pca_first_component_explained_variance": null,
+      "equal_weight_vs_pca_spearman": null,
+      "pca_loadings": {},
+      "leave_one_indicator_out_spearman": {}
+    }
+  },
+  "grouping": {
+    "method": "Equal-weight mean of Korea-weighted z-scores for PAREDINT and HISEI; bottom/top quartiles only.",
+    "reason": "HOMEPOS is deliberately excluded from grouping to avoid circularly defining the resources score.",
+    "lower_cut": -0.5124082230357694,
+    "upper_cut": 0.7368667097728865
+  },
+  "between_dimension_correlations": {
+    "resources__human_support": 0.13102978583999259,
+    "resources__digital_access": 0.2158177507318013,
+    "resources__learning_agency": 0.24497560334167215,
+    "resources__wellbeing": 0.12228739390934942,
+    "human_support__digital_access": 0.2568110506883668,
+    "human_support__learning_agency": 0.295305575546836,
+    "human_support__wellbeing": 0.2404911751188463,
+    "digital_access__learning_agency": 0.2759381556512462,
+    "digital_access__wellbeing": 0.1508681234301918,
+    "learning_agency__wellbeing": 0.3417000279504972
+  },
+  "scoring": {
+    "indicator_preprocessing": "Direction-aligned, survey-weighted 0.5/99.5% winsorisation, Korea-weighted z-score.",
+    "composite": "Equal-weight mean, requiring each dimension's configured minimum non-missing indicators.",
+    "display_scale": "Survey-weighted empirical percentile rank from 0 to 100 within Korea.",
+    "sensitivity": "Weighted PCA comparison, descriptive Cronbach alpha, leave-one-indicator-out rank correlations, and between-dimension correlations.",
+    "measurement_warning": "The dimensions are formative composites. Alpha and PCA are diagnostics, not proof of reliability or construct validity.",
+    "important_limit": "PISA is cross-sectional. These scores are descriptive population-relative indices, not individual diagnoses or causal effects."
+  }
+}

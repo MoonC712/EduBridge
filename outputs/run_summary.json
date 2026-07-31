@@ -1,0 +1,22 @@
+{
+  "country": "KOR",
+  "student_records_after_filter": 6454,
+  "school_records_after_filter": 186,
+  "merged_records": 6454,
+  "eligible_four_group_records": 2913,
+  "groups": {
+    "urban_school__higher_background": 1459,
+    "urban_school__lower_background": 1317,
+    "rural_school__lower_background": 77,
+    "rural_school__higher_background": 60
+  },
+  "outputs": [
+    "variable_audit.csv",
+    "audit_summary.json",
+    "validation_report.json",
+    "korea_scored_anonymous.csv.gz",
+    "four_group_archetypes.csv",
+    "representative_prototypes.csv",
+    "korea_model_profiles.csv.gz"
+  ]
+}
